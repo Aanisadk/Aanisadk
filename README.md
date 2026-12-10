@@ -1,6 +1,5 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm aanisadk</h1>
 
-<p align="center">I build computer vision applications in Python and Bluetooth devices with the ESP32, including a <a href="https://github.com/Aanisadk/esp32-air-mouse">wireless mouse controlled by wrist movement</a>.</p>
 
 
 <p align="center">
