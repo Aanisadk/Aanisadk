@@ -8,12 +8,7 @@
 
 ## 📌 About Me
 
-- 🤖 AI/ML Developer passionate about building intelligent, real-world applications.
-- 🐍 Python Developer exploring Machine Learning, Deep Learning, and Computer Vision.
-- 🚀 Building AI-powered solutions and experimenting with emerging technologies.
-- 💡 Interested in software innovation, automation, and open-source development.
-- 🔬 Turning ideas into practical projects through continuous experimentation and learning.
-- 🌱 Always exploring new technologies and pushing beyond what's possible.
+AI/ML Developer passionate about building intelligent, real-world applications. Python Developer exploring Machine Learning, Deep Learning, and Computer Vision. Building AI-powered solutions and experimenting with emerging technologies. Interested in software innovation, automation, and open-source development. Turning ideas into practical projects through continuous experimentation and learning. Always exploring new technologies and pushing beyond what's possible.
 
 
 ## 📊 GitHub Stats & Trophies
